@@ -1,6 +1,6 @@
 # Catppuccin → T3 Themes Sync
 
-This branch is the default branch of `ncn1issad/t3-themes`. It polls the Catppuccin T3 Code port (`catppuccin/t3-code`, falling back to `ncn1issad/t3-code` before org transfer) every hour and opens single-file update PRs against `SunkenInTime/t3-themes` whenever any of the three flagship Lavender themes change:
+This branch is the default branch of `ncn1issad/t3-themes`. It polls the Catppuccin T3 Code port (`catppuccin/t3-code`, falling back to `ncn1issad/t3-code` before org transfer) once a day and opens single-file update PRs against `SunkenInTime/t3-themes` whenever any of the three flagship Lavender themes change:
 
 - `themes/catppuccin-mocha-lavender.json`
 - `themes/catppuccin-macchiato-lavender.json`
